@@ -1,0 +1,11 @@
+Case Identifier,Input,Expected Behavior,Actual Behavior,Result
+TC01,Original expense dataset,12 unique records after duplicate removal,12 unique records,PASS
+TC02,One missing amount,Missing amount filled using median 200,Median = 200.0; missing values = 0,PASS
+TC03,Original expense dataset,Total expense should be 3050,Total = 3050.0,PASS
+TC04,Dataset containing duplicate ID,All IDs should be unique,IDs unique = True,PASS
+TC05,Empty dataset,Detect empty dataset,Empty dataset detected,PASS
+TC06,All amounts missing,Median should not be calculated,Median unavailable,PASS
+TC07,Food and Entertainment categories,Accept and include unexpected category,"Categories: ['Entertainment', 'Food']",PASS
+TC08,Empty dataset,Reject empty dataset with an error,Dataset is empty,PASS
+TC09,All amounts missing,Reject data because median is unavailable,All expense amounts are missing,PASS
+TC10,Food and Entertainment categories,Accept both categories and calculate totals,"{'Entertainment': 200, 'Food': 100}",PASS
