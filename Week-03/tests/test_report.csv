@@ -1,0 +1,11 @@
+Case ID,Input,Expected Behavior,Actual Behavior,Result
+CLS-NORMAL,Two Wine samples,Two valid class predictions,"[0, 0]",PASS
+CLS-EMPTY,Empty classification input,ValueError,ValueError raised correctly,PASS
+CLS-SINGLE,One Wine sample,One valid class prediction,[0],PASS
+CLS-WRONG-FEATURES,One sample with 12 features,ValueError,ValueError raised correctly,PASS
+REG-NORMAL,Inputs 3 and 8,Two finite predictions,"[18.45, 41.42]",PASS
+REG-EMPTY,Empty regression input,ValueError,ValueError raised correctly,PASS
+REG-SINGLE,Input 5,One finite prediction,[26.55],PASS
+REG-ZERO,Input 0,One finite prediction,[9.0],PASS
+REG-NEGATIVE,Input -2,ValueError,ValueError raised correctly,PASS
+REG-DUPLICATE,Two inputs with value 4,Two equal predictions,"[22.32, 22.32]",PASS
