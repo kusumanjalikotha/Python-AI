@@ -1,0 +1,5 @@
+Case ID,Input,Expected Behavior,Actual Behavior,Result
+TC01,One valid Wine dataset sample,One valid class prediction,Prediction: 0,PASS
+TC02,Five valid Wine dataset samples,Five predictions,Predictions returned: 5,PASS
+TC03,Input with only 5 features,Reject input with incorrect feature count,ValueError raised as expected,PASS
+TC04,Empty input with 13 features,Reject empty input,ValueError raised as expected,PASS
