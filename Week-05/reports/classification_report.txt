@@ -1,0 +1,71 @@
+
+WEEK-05: CLASSIFICATION MODEL COMPARISON REPORT
+
+1. Objective
+To compare Decision Tree, Random Forest, AdaBoost and Gradient Boosting using the Wine dataset.
+
+2. Dataset
+Dataset: Wine
+Total samples: 178
+Features: 13
+Target classes: 3
+Development data: 80%
+Reserved test data: 20%
+Cross-validation: 5-fold Stratified K-Fold
+Random seed: 42
+
+3. Models Compared
+- Decision Tree
+- Random Forest
+- AdaBoost
+- Gradient Boosting
+
+4. Evaluation Metric
+Macro F1-score was used to compare the models.
+Mean and standard deviation were calculated across five folds.
+
+5. Results
+Enter the actual mean F1-score and standard deviation for each model from:
+outputs/ensemble_comparison_output.txt
+
+Decision Tree:
+Mean F1:
+Standard deviation:
+
+Random Forest:
+Mean F1:
+Standard deviation:
+
+AdaBoost:
+Mean F1:
+Standard deviation:
+
+Gradient Boosting:
+Mean F1:
+Standard deviation:
+
+6. Iris Tree and Forest Comparison
+The Iris dataset was used separately to compare a Decision Tree and Random Forest.
+
+Enter the actual accuracy and macro F1-score from:
+outputs/iris_tree_forest_output.txt
+
+Decision Tree:
+Accuracy:
+Macro F1:
+
+Random Forest:
+Accuracy:
+Macro F1:
+
+7. Observation
+Compare the ensemble models with the single Decision Tree.
+Identify the model with the highest cross-validation mean F1-score.
+Mention whether the ensemble models performed better than the single estimator.
+
+8. Limitation
+Model performance depends on the dataset, selected parameters and train-test split.
+A model that performs well on one dataset may not perform equally well on another.
+
+9. Conclusion
+The experiment demonstrates how ensemble learning combines multiple estimators and compares their classification performance.

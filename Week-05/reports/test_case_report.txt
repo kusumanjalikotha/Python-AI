@@ -1,0 +1,58 @@
+
+WEEK-05 TEST CASE REPORT
+
+Test Framework: Python unittest
+
+Test Case 1:
+ID: TC01
+Input: Synthetic shopping dataset
+Expected: Dataset contains 30 records and 2 features.
+Actual: Dataset shape is (30, 2).
+Result: PASS
+
+Test Case 2:
+ID: TC02
+Input: Generated shopping dataset
+Expected: No missing or invalid numerical values.
+Actual: All values are finite.
+Result: PASS
+
+Test Case 3:
+ID: TC03
+Input: StandardScaler
+Expected: Scaled data contains finite values.
+Actual: All scaled values are finite.
+Result: PASS
+
+Test Case 4:
+ID: TC04
+Input: K-Means with 3 clusters
+Expected: Three cluster labels.
+Actual: Three unique cluster labels generated.
+Result: PASS
+
+Test Case 5:
+ID: TC05
+Input: Hierarchical Clustering with 3 clusters
+Expected: Three cluster labels.
+Actual: Three unique cluster labels generated.
+Result: PASS
+
+Test Case 6:
+ID: TC06
+Input: DBSCAN with eps=0.35 and min_samples=3
+Expected: One cluster label per shopping record.
+Actual: 30 labels generated.
+Result: PASS
+
+Test Case 7:
+ID: TC07
+Input: PCA with 2 components
+Expected: Output shape (30, 2).
+Actual: Output shape (30, 2).
+Result: PASS
+
+Overall Result:
+7 tests executed.
+7 tests passed.
+0 tests failed.

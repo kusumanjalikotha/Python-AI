@@ -1,0 +1,84 @@
+
+WEEK-05: CUSTOMER SHOPPING CLUSTERING OBSERVATION REPORT
+
+1. Objective
+To group fictional shopping records using K-Means, Hierarchical Clustering and DBSCAN.
+
+2. Dataset
+Total records: 30
+Feature 1: Number of visits
+Feature 2: Spending amount
+Data type: Synthetic
+Random seed: 42
+
+3. Preprocessing
+StandardScaler was used to scale both features because visits and spending have different numerical ranges.
+
+PCA was applied to represent the scaled records using two principal components.
+
+4. Algorithms Compared
+
+K-Means:
+Divides records into a predefined number of clusters.
+
+Hierarchical Clustering:
+Creates groups by progressively merging similar records.
+
+DBSCAN:
+Groups densely connected records and can identify noise points.
+
+5. Results
+
+Enter the actual cluster counts from:
+outputs/shopping_clustering_output.txt
+
+K-Means:
+Cluster counts:
+
+Hierarchical:
+Cluster counts:
+
+DBSCAN:
+Cluster counts:
+Noise points:
+
+6. PCA Visualisation
+
+The following plots were generated:
+
+- k-means_pca.png
+- hierarchical_pca.png
+- dbscan_pca.png
+
+PCA provides a two-dimensional representation of the scaled records for visual comparison.
+
+7. Parameter Experiment
+
+DBSCAN eps was changed from 0.35 to 0.20 while keeping min_samples equal to 3.
+
+Baseline eps = 0.35:
+Number of clusters:
+Noise points:
+
+Changed eps = 0.20:
+Number of clusters:
+Noise points:
+
+Observation:
+Describe how changing eps affected the clusters and noise points.
+
+8. Interpretation
+
+Compare the clustering patterns produced by the three algorithms.
+K-Means assigns every record to a cluster.
+DBSCAN may identify records as noise.
+Cluster labels are arbitrary and do not represent a ranking.
+
+9. Limitation
+
+The dataset is fictional and synthetically generated.
+The resulting groups cannot be treated as proven real-world customer categories.
+
+10. Conclusion
+
+The experiment demonstrates how different clustering algorithms group shopping records and how feature scaling and DBSCAN parameters affect clustering results.

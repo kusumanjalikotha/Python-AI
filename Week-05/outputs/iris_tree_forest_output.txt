@@ -1,0 +1,35 @@
+﻿IRIS TREE AND FOREST COMPARISON
+--------------------------------
+Total samples: 150
+Training samples: 120
+Test samples: 30
+
+Model: Decision Tree
+Accuracy: 0.933
+Macro F1: 0.933
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        10
+           1       0.90      0.90      0.90        10
+           2       0.90      0.90      0.90        10
+
+    accuracy                           0.93        30
+   macro avg       0.93      0.93      0.93        30
+weighted avg       0.93      0.93      0.93        30
+
+
+Model: Random Forest
+Accuracy: 0.933
+Macro F1: 0.933
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        10
+           1       0.90      0.90      0.90        10
+           2       0.90      0.90      0.90        10
+
+    accuracy                           0.93        30
+   macro avg       0.93      0.93      0.93        30
+weighted avg       0.93      0.93      0.93        30
+

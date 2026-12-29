@@ -1,0 +1,27 @@
+﻿SHOPPING CUSTOMER CLUSTERING COMPARISON
+---------------------------------------
+Total records: 30
+Features: Visits and Spending
+PCA output shape: (30, 2)
+PCA explained variance: [0.995 0.005]
+
+Algorithm: K-Means
+Cluster counts: {np.int32(0): np.int64(10), np.int32(1): np.int64(10), np.int32(2): np.int64(10)}
+Cluster centres (visits, spending):
+[[  8.2  298.66]
+ [ 14.9  608.55]
+ [  3.13  96.2 ]]
+
+Algorithm: Hierarchical
+Cluster counts: {np.int64(0): np.int64(10), np.int64(1): np.int64(10), np.int64(2): np.int64(10)}
+
+Algorithm: DBSCAN
+Cluster counts: {np.int64(0): np.int64(10), np.int64(1): np.int64(10), np.int64(2): np.int64(10)}
+Noise points: 0
+
+DBSCAN PARAMETER EXPERIMENT
+---------------------------
+eps: 0.35 | Clusters: 3 | Noise points: 0
+eps: 0.2 | Clusters: 3 | Noise points: 1
+
+Clustering plots saved in the outputs folder.

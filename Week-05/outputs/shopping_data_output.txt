@@ -1,0 +1,38 @@
+﻿FICTIONAL SHOPPING DATA
+----------------------
+Total shopping records: 30
+Features: Visits and Spending
+
+Generated data:
+Customer 1: Visits = 3.21, Spending = 84.40
+Customer 2: Visits = 3.53, Spending = 114.11
+Customer 3: Visits = 1.63, Spending = 80.47
+Customer 4: Visits = 3.09, Spending = 95.26
+Customer 5: Visits = 2.99, Spending = 87.20
+Customer 6: Visits = 3.62, Spending = 111.67
+Customer 7: Visits = 3.05, Spending = 116.91
+Customer 8: Visits = 3.33, Spending = 87.11
+Customer 9: Visits = 3.26, Spending = 85.62
+Customer 10: Visits = 3.61, Spending = 99.25
+Customer 11: Visits = 7.87, Spending = 286.38
+Customer 12: Visits = 8.86, Spending = 296.91
+Customer 13: Visits = 7.70, Spending = 292.96
+Customer 14: Visits = 8.37, Spending = 307.31
+Customer 15: Visits = 8.29, Spending = 308.62
+Customer 16: Visits = 9.50, Spending = 291.87
+Customer 17: Visits = 7.64, Spending = 283.72
+Customer 18: Visits = 8.43, Spending = 322.58
+Customer 19: Visits = 7.92, Spending = 283.20
+Customer 20: Visits = 7.42, Spending = 313.01
+Customer 21: Visits = 15.74, Spending = 613.58
+Customer 22: Visits = 14.33, Spending = 605.80
+Customer 23: Visits = 15.12, Spending = 605.47
+Customer 24: Visits = 15.87, Spending = 605.59
+Customer 25: Visits = 15.68, Spending = 601.69
+Customer 26: Visits = 15.29, Spending = 615.78
+Customer 27: Visits = 13.54, Spending = 592.01
+Customer 28: Visits = 14.53, Spending = 584.03
+Customer 29: Visits = 14.72, Spending = 637.37
+Customer 30: Visits = 14.13, Spending = 624.21
+
+Data shape: (30, 2)

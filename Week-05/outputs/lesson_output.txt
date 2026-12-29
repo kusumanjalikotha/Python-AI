@@ -1,0 +1,7 @@
+﻿RandomForestClassifier 0.9210526315789473
+AdaBoostClassifier 0.8947368421052632
+GradientBoostingClassifier 0.9736842105263158
+KMeans [1 1 1 1 1 1 1 1 1 1]
+DBSCAN [0 0 0 0 0 0 0 0 0 0]
+AgglomerativeClustering [1 1 1 1 1 1 1 1 1 1]
+(150, 2)

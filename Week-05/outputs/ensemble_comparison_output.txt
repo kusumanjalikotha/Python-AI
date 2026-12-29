@@ -1,0 +1,11 @@
+﻿ENSEMBLE MODEL COMPARISON
+-------------------------
+Dataset samples: 178
+Development samples: 142
+Reserved test samples: 36
+Cross-validation folds: 5
+
+Decision Tree | Mean F1: 0.906 | Standard Deviation: 0.057
+Random Forest | Mean F1: 0.973 | Standard Deviation: 0.04
+AdaBoost | Mean F1: 0.964 | Standard Deviation: 0.002
+Gradient Boosting | Mean F1: 0.905 | Standard Deviation: 0.093
